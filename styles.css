@@ -96,5 +96,27 @@ button{
     text-align: center;
     color: grey;
  }
+ 
+ .quote{
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 150px;
+    padding-bottom: 80px;
+ }
 
+ .quote-text{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    max-width: 830px;
+    display: flex;
+    flex-direction: column;
+ }
 
+.quote-text p{
+    align-self: end;
+    font-weight: 700;
+    font-size: 24px;
+}
