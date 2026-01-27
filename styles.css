@@ -53,10 +53,10 @@ ul {
     margin-bottom: 8px;
 }
  
-button{
+.signup-top, button{
     background-color: #3882F6;
     color: #F9FAF8;
-    padding: 8px 25px;
+    padding: 8px 15px;
     border: none;
     border-radius: 8px;
     
@@ -120,3 +120,28 @@ button{
     font-weight: 700;
     font-size: 24px;
 }
+
+.signup-section{
+    display: flex;
+    justify-content: center;
+    padding: 100px;
+}
+
+.signup-bar{
+    display: flex;
+    justify-content: center;
+    color: #F9FAF8;
+    background-color: #3882F6;
+    padding: 50px 100px 50px 100px;
+    gap: 80px;
+    border-radius: 8px;
+}
+
+.signup-bottom button{
+    padding: 8px 30px;
+    border: #E5E7EB 2px solid;
+    border-radius: 8px;
+}
+
+
+
