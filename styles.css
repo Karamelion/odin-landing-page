@@ -143,5 +143,14 @@ ul {
     border-radius: 8px;
 }
 
+.footer{
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    color: #F9FAF8;
+    padding: 40px 100px 40px 100px;
+}
+
+
 
 
